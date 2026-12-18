@@ -2,4 +2,3 @@ target/
 .idea/
 *.iml
 server.log
-__pycache__/

@@ -17,7 +17,7 @@ Feature: User registration
     Then I should see the error for "<field>" with text "<message>"
 
     Examples:
-      | problem          | field           | message                                                          |
-      | missing surname  | Surname         | Last Name is required                                            |
-      | different passwords | ConfirmPassword | Password did not match                                         |
-      | terms not accepted | TermsAccept   | You must confirm that you have read and accepted our Terms and Conditions |
+      | problem             | field           | message                                                                   |
+      | missing surname     | Surname         | Last Name is required                                                     |
+      | different passwords | ConfirmPassword | Password did not match                                                    |
+      | terms not accepted  | TermsAccept     | You must confirm that you have read and accepted our Terms and Conditions |
